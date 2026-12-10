@@ -149,8 +149,37 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Burnt Orchid Organics","url":"https://www.burntorchidorganics.org/","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","bestRating":"5","reviewCount":"88"},"sameAs":["https://www.etsy.com/shop/BurntOrchidOrg"]}
 </script>
+<style>
+  html{scroll-behavior:auto;scroll-padding-top:110px}
+  header{position:static}
+  .hero{padding:64px 0}
+  .trust{background:var(--cream);border-bottom:1px solid var(--line)}
+  .trust ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 24px;padding:20px 24px;font-size:.92rem;font-weight:600;color:var(--green-deep)}
+  .home-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .home-grid.outcomes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .home-grid .group{display:flex;flex-direction:column;border-top-width:3px}
+  .home-grid .sub{margin:12px 0 0;color:#4E6055}
+  .home-grid .card-link{margin-top:auto;padding-top:18px;color:var(--green-deep)}
+  .sensory-note{margin-top:24px;max-width:780px;color:#4E6055;font-size:.95rem}
+  .soft-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:32px 0 0;text-align:left}
+  .soft-grid div{border:1px solid #81998B;border-radius:8px;padding:18px}
+  .soft-grid dt{font-weight:700;color:#fff}
+  .soft-grid strong{display:block;color:var(--amber-light);font-size:2rem}
+  .soft-grid dd{font-size:.95rem;color:#EDF0E9;margin-top:8px}
+  .btn-primary,.nav-cta,.nlsec .home-form button{background:var(--amber);color:#1A241D}
+  .btn-primary:hover,.nav-cta:hover,.nlsec .home-form button:hover{background:var(--amber-light);color:#1A241D}
+  .section-lede,.rc-card p,.sj-card p{color:#4E6055}
+  .sjsec .section-lede{color:#DCE5DE}
+  :focus-visible{outline:3px solid #A96F1E;outline-offset:4px}
+  .hero :focus-visible,.soft :focus-visible,.sjsec :focus-visible,footer :focus-visible{outline-color:#FBF7EF}
+  .skip-link{position:absolute;left:12px;top:12px;transform:translateY(-200%);background:#fff;padding:12px;z-index:100}
+  .skip-link:focus{transform:none}
+  @media(max-width:760px){.home-grid,.home-grid.outcomes{grid-template-columns:1fr}.soft-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:48px 0}.trust ul{justify-content:flex-start}.cta-row .btn{max-width:100%}}
+  @media(max-width:360px){.soft-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
+<a class="skip-link" href="#top">Skip to main content</a>
 
 <header>
   <div class="wrap nav">
@@ -173,168 +202,54 @@
 </header>
 
 <main id="top">
-  <section class="hero">
+  <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
-      <span class="eyebrow">Burnt Orchid Organics</span>
-      <h1>Sensory-safe aromatherapy, made for neurodivergent minds.</h1>
-      <p class="lede">100% natural aromatherapy sprays, wellness bundles and SOFT™ wellbeing programmes, handcrafted in the UK — for nervous systems that experience the world differently.</p>
-<p style="margin:-14px 0 26px;color:#C9D8CD;font-size:1.05rem;max-width:640px">Scent travels by a shortcut — straight to the parts of the brain that hold memory and feeling. That’s why one quiet mist can change how a room holds you, in about half a second.</p>
-      <p style="margin:0 0 18px;color:#DCE5DE;font-size:1rem"><span style="color:var(--amber-light);letter-spacing:0.1em">★★★★★</span> <a href="/reviews/" style="color:#FBF7EF;text-decoration:underline;text-underline-offset:3px">5.0 from 88 reviews</a></p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://www.etsy.com/shop/BurntOrchidOrg" target="_blank" rel="noopener">Shop on Etsy</a>
-        <a class="btn btn-on-green" href="#shop">Explore the range</a>
-      </div>
+      <span class="eyebrow">Sensory-first wellbeing</span>
+      <h1 id="hero-title">Sensory-safe aromatherapy, made for neurodivergent minds.</h1>
+      <p class="lede">100% natural aromatherapy sprays, wellbeing bundles and sensory support programmes designed for nervous systems that experience the world differently.</p>
+      <div class="cta-row"><a class="btn btn-primary" href="/shop/">Shop the Collection</a><a class="btn btn-on-green" href="#soft">Learn About SOFT™</a></div>
     </div>
   </section>
-
-  <section class="alt" id="story">
-  <div class="wrap">
-<section style="background:#fff;border-bottom:1px solid var(--line);padding:24px 0;">
-  <div class="wrap">
-    <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:18px 28px;font-weight:600;color:var(--green-deep);text-align:center;">
-      <span>✓ Neurodivergent-led</span>
-      <span>✓ Former Mental Health Nurse</span>
-      <span>✓ Handcrafted in the UK</span>
-      <span>✓ 88 Five-Star Reviews</span>
-      <span>✓ Sensory-Safe Formulations</span>
-    </div>
-  </div>
-</section>
+  <aside class="trust" aria-label="Why you can trust us"><ul class="wrap">
+    <li>✓ Neurodivergent-led</li><li>✓ Former Mental Health Nurse</li><li>✓ Handcrafted in the UK</li><li>✓ Sensory-safe formulations</li><li>✓ <a href="/reviews/">88+ five-star reviews</a></li>
+  </ul></aside>
+  <section class="alt" id="story"><div class="wrap">
     <h2>Why Burnt Orchid feels different</h2>
-
-    <p class="section-lede">
-      Created by a former mental health nurse and designed for sensitive nervous systems.
-    </p>
-
-    <p class="mission">
-      Many aromatherapy products are chosen for fragrance alone. Burnt Orchid Organics uses the SOFT™ Framework, a neurodivergent-informed approach that considers sensory experience, scent intensity, formulation and therapeutic purpose.
-    </p>
-
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:40px;">
-
-      <div class="group">
-        <h3>Neurodivergent-led</h3>
-        <p>
-          Created by someone who understands sensory overwhelm, hyperosmia, regulation and the realities of navigating a world that often feels too loud, too bright or too much.
-        </p>
-      </div>
-
-      <div class="group">
-        <h3>Former Mental Health Nurse</h3>
-        <p>
-          Built on a foundation of wellbeing, compassionate care and evidence-informed practice, with a focus on supporting the whole person.
-        </p>
-      </div>
-
-      <div class="group">
-        <h3>Sensory-safe first</h3>
-        <p>
-          Our blends are designed to support the nervous system rather than compete with it, using carefully balanced scent profiles that calm rather than overwhelm.
-        </p>
-      </div>
-
-      <div class="group">
-        <h3>Handcrafted in the UK</h3>
-        <p>
-          Small-batch aromatherapy created with transparency, quality ingredients and thoughtful formulation at the heart of every product.
-        </p>
-      </div>
-
+    <p class="mission">Sensory-first, not fragrance-first.</p>
+    <p class="section-lede" style="margin-top:20px">Created for neurodivergent people, sensory-sensitive individuals, carers and anyone who finds conventional wellness products overwhelming.</p>
+    <div class="home-grid">
+      <div class="group"><h3>Lived experience</h3><p>Neurodivergent-led design that recognises sensory overwhelm and differences in how we experience scent.</p></div>
+      <div class="group"><h3>Gentle by design</h3><p>Thoughtful formulation considers scent intensity and hyperosmia, rather than fragrance alone.</p></div>
+      <div class="group"><h3>Evidence-informed wellbeing</h3><p>Compassionate, non-clinical support informed by mental health nursing experience and aromatherapy practice.</p></div>
     </div>
-
-  </div>
-</section>
-  <section id="shop">
-    <div class="wrap">
-      <h2>Find the support you need today</h2>
-      <p class="section-lede">
-Choose by the support you need most. Every blend is designed for sensitive nervous systems and built around real wellbeing goals.
-</p>
-      <div class="groups">
-        <div class="group">
-              <h3>🌙 Sleep & Rest</h3><p class="sub">
-For winding down, bedtime routines and deeper rest.
-</p>
-      <p class="sub">50ml £10 · 100ml £16 — pick by concern, soft and never overwhelming.</p>
-          <ul class="product-list">
-            <li><span class="name">Lounging Lavender™</span><span class="tag">Sleep</span></li>
-            <li><span class="name">Soft Echo™</span><span class="tag">Sleep · extra-gentle</span></li>
-            <li><span class="name">Night Root™</span><span class="tag">Lavender &amp; sandalwood</span></li>
-            <li><span class="name">Stillflower™</span><span class="tag">Lavender &amp; chamomile</span></li>
-            <li><span class="name">Calmomile Calm™</span><span class="tag">Calm</span></li>
-            <li><span class="name">Hollow Calm™</span><span class="tag">Calm</span></li>
-            <li><span class="name">Gentle Rise™</span><span class="tag">Sensory support</span></li>
-            <li><span class="name">Lucid Thread™</span><span class="tag">Focus</span></li>
-            <li><span class="name">Amber Rise</span><span class="tag">Energy</span></li>
-            <li><span class="name">Winterwake</span><span class="tag">Mood</span></li>
-            <li><span class="name">Coastal Path™</span><span class="tag">Summer · beach</span></li>
-            <li><span class="name">Sea Mist &amp; Driftwood™</span><span class="tag">Summer · beach</span></li>
-            <li><span class="name">Wild Herb Garden™</span><span class="tag">Summer · beach</span></li>
-            <li><span class="name">Wild Meadow Protection Mist™</span><span class="tag">Outdoor protection</span></li>
-          </ul>
-          <a class="card-link" href="https://www.etsy.com/shop/BurntOrchidOrg" target="_blank" rel="noopener">Shop sprays →</a>
-        </div>
-        <div class="group">
-             <h3>🌿 Calm & Regulation</h3>
-         <p class="sub">
-For overwhelm, stress and busy nervous systems.
-</p>        <ul class="product-list">
-            <li><span class="name">School Success Bundle</span><span class="tag">£17.05</span></li>
-            <li><span class="name">New Parent Calm Kit</span><span class="tag">£24.60</span></li>
-            <li><span class="name">Mother &amp; Baby Set</span><span class="tag">£55.50</span></li>
-          </ul>
-          <p class="sub" style="margin-top:14px">Focus, calm and sleep support for children — full ingredient transparency.</p>
-          <a class="card-link" href="https://www.etsy.com/shop/BurntOrchidOrg" target="_blank" rel="noopener">Shop SOFT™ Little →</a>
-        </div>
-        <div class="group">
-          <h3>SOFT™ Wellbeing Programmes</h3>
-          <p class="sub">Personalised six-week programmes, facilitated by email. Neurodivergent-led, non-clinical support.</p>
-          <ul class="product-list">
-            <li><span class="name">Programme — Individual</span><span class="tag">£195</span></li>
-            <li><span class="name">Programme — Parent &amp; Carer</span><span class="tag">£165</span></li>
-            <li><span class="name">Assessment</span><span class="tag">£25</span></li>
-            <li><span class="name">Follow-Up</span><span class="tag">£20</span></li>
-          </ul>
-          <p class="sub" style="margin-top:12px;color:var(--green)"><strong>50% concession rate available</strong> — mention it when you enquire.</p>
-          <a class="card-link" href="mailto:annette@burntorchidorganics.org?subject=SOFT%20Wellbeing%20Programme%20enquiry">Enquire by email →</a>
-        </div>
-      </div>
-
-      <p style="margin-top:28px"><a class="btn btn-ghost" href="https://www.etsy.com/shop/BurntOrchidOrg" target="_blank" rel="noopener">See everything on Etsy</a></p>
-    </div>
-  </section>
-
-  <section class="soft">
-    <div class="wrap">
-      <h2>The SOFT™ Framework</h2>
-      <p>Every blend is built on a neurodivergent-affirming method for choosing scents that calm rather than overload — so the products support regulation, never fight it.</p>
-      <span class="pill">A proprietary framework of Burnt Orchid Organics</span>
-    </div>
-  </section>
-
-  <section class="sjsec" id="sensory-justice">
-    <div class="wrap sj">
-      <div>
-        <h2>Sensory Justice</h2>
-        <p class="section-lede">Burnt Orchid Organics founded Sensory Justice — a patient-led campaign for mandatory sensory awareness training in the NHS.</p>
-        <p style="color:#DCE5DE">Healthcare wasn't designed for every nervous system. We're working to change that — because sensory safety is the standard, not the exception.</p>
-        <div class="cta-row" style="margin-top:26px">
-          <a class="btn btn-primary" href="https://c.org/57P5dF9Tfg" target="_blank" rel="noopener">Sign the petition</a>
-          <a class="btn btn-on-green" href="https://sensoryjustice.co.uk" target="_blank" rel="noopener">sensoryjustice.co.uk</a>
-        </div>
-      </div>
-      <div class="sj-card">
-        <h3>Why it matters</h3>
-        <p>15–20% of the UK is neurodivergent. Yet there is no mandatory sensory awareness training for NHS staff — so lights, noise and rushed communication become barriers to care.</p>
-        <p style="margin-bottom:0">Lived experience is evidence. This campaign is led by it.</p>
-      </div>
-    </div>
-  </section>
+    <p class="sensory-note">Sensory-safe describes our approach, not a guarantee of individual tolerance. Scent preferences vary; choose what feels right for you, including no scent at all.</p>
+  </div></section>
+  <section id="shop"><div class="wrap">
+    <h2>Find the support you need</h2><p class="section-lede">Start with how you want to feel, rather than a product type.</p>
+    <div class="home-grid outcomes"><div class="group"><h3>Sleep &amp; Rest</h3><p>For winding down and bedtime routines.</p><p class="sub">Soft Echo™ · Lounging Lavender™</p><a class="card-link" href="#sleep">Explore Sleep &amp; Rest</a></div><div class="group"><h3>Calm &amp; Regulation</h3><p>For moments of overwhelm and everyday calm.</p><p class="sub">Calmomile Calm™ · Hollow Calm™</p><a class="card-link" href="#calm">Explore Calm &amp; Regulation</a></div><div class="group"><h3>Focus &amp; Clarity</h3><p>For creating a gentle cue for tasks and transitions.</p><p class="sub">Lucid Thread™</p><a class="card-link" href="#focus">Explore Focus &amp; Clarity</a></div><div class="group"><h3>Sensory Reset</h3><p>For making space when the world feels too much.</p><p class="sub">Gentle Rise™</p><a class="card-link" href="#reset">Explore Sensory Reset</a></div></div>
+  </div></section>
+  <section class="soft" id="soft"><div class="wrap">
+    <h2>The SOFT™ Framework</h2><p>Because not every nervous system experiences scent in the same way.</p>
+    <dl class="soft-grid"><div><dt><strong>S</strong> Sensory</dt><dd>Individual sensory needs and preferences.</dd></div><div><dt><strong>O</strong> Olfactory</dt><dd>How scent is perceived and experienced.</dd></div><div><dt><strong>F</strong> Formulation</dt><dd>Thoughtful balance and scent intensity.</dd></div><div><dt><strong>T</strong> Therapeutic</dt><dd>A clear, non-clinical wellbeing purpose.</dd></div></dl>
+    <span class="pill">A proprietary framework of Burnt Orchid Organics</span>
+    <p style="margin-top:24px"><a class="btn btn-on-green" href="/programmes/">Explore SOFT™ programmes</a></p>
+  </div></section>
+  <section id="featured"><div class="wrap">
+    <h2>Gentle support for everyday life</h2><p class="section-lede">A few places to begin. Explore the full range for ingredients, sizes and individual suitability.</p>
+    <div class="home-grid outcomes"><article class="group" id="sleep"><p class="sub">Sleep &amp; Rest</p><h3>Soft Echo™</h3><p>An extra-gentle option for people who prefer a softer scent at bedtime.</p><a class="card-link" href="/sprays/">Explore Soft Echo™ in our spray range</a></article><article class="group" id="calm"><p class="sub">Calm &amp; Regulation</p><h3>Calmomile Calm™</h3><p>A blend to explore as part of your own calming routine.</p><a class="card-link" href="/sprays/">Explore Calmomile Calm™ in our spray range</a></article><article class="group" id="focus"><p class="sub">Focus &amp; Clarity</p><h3>Lucid Thread™</h3><p>A scent cue for your workspace or daily transitions.</p><a class="card-link" href="/sprays/">Explore Lucid Thread™ in our spray range</a></article><article class="group" id="reset"><p class="sub">Sensory Reset</p><h3>Gentle Rise™</h3><p>Sensory support for moments when you need to make space for yourself.</p><a class="card-link" href="/sprays/">Explore Gentle Rise™ in our spray range</a></article></div>
+    <p style="margin-top:28px"><a class="btn btn-ghost" href="/shop/">Browse the full collection</a></p>
+    <div class="rc" style="margin-top:32px"><div class="rc-card"><h3>SOFT™ Little</h3><p>Explore wellbeing bundles for families and carers, with ingredient and suitability information.</p><a href="/soft-little/">Explore SOFT™ Little</a></div><div class="rc-card"><h3>Personalised wellbeing support</h3><p>Six-week, non-clinical programmes facilitated by email for individuals, parents and carers.</p><a href="/programmes/">Explore programmes</a></div></div>
+  </div></section>
+  <section class="sjsec" id="sensory-justice"><div class="wrap sj">
+    <div><h2>More than aromatherapy</h2><p class="section-lede">Every purchase supports our wider commitment to sensory inclusion and sensory rights.</p><p>Burnt Orchid Organics is the home of Sensory Justice, a patient-led campaign for mandatory sensory awareness training in the NHS.</p><div class="cta-row" style="margin-top:26px"><a class="btn btn-primary" href="https://sensoryjustice.co.uk">Discover Sensory Justice</a><a class="btn btn-on-green" href="https://c.org/57P5dF9Tfg">Sign the petition</a></div></div>
+    <div class="sj-card"><h3>Sensory inclusion matters</h3><p>Lights, noise, scent and communication can create barriers to care. Our wider mission is to help sensitive nervous systems feel understood and included.</p><p style="margin-bottom:0">Lived experience is at the heart of this work.</p></div>
+  </div></section>
+  <section class="alt" id="founder"><div class="wrap"><h2>Meet Annette Friar</h2><p class="mission">Former Mental Health Nurse, aromatherapist, neurodivergent advocate and founder of Sensory Justice.</p><p class="section-lede" style="margin-top:20px">Annette created Burnt Orchid Organics to bring lived experience, compassionate care and thoughtful aromatherapy together — putting sensory needs at the centre of wellbeing.</p><a class="btn btn-ghost" href="/about/">Read our founder story</a></div></section>
 
   <section class="alt" id="blog">
     <div class="wrap">
       <h2>Learn &amp; connect</h2>
-      <p class="section-lede">Guides and community, moving over from the old site.</p>
+      <p class="section-lede">Gentle resources and community for sensory wellbeing.</p>
       <div class="rc">
         <div class="rc-card">
           <h3>Blog</h3>
